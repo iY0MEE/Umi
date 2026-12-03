@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**iY0MEE/iY0MEE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/iY0MEE">
+  <img src="./assets/hero-solar-system.svg" width="100%" alt="Solar System GitHub Profile — iY0MEE" />
+</a>
 
-Here are some ideas to get you started:
+<sub><i>You are the sun · your languages orbit as planets · projects travel as moons</i></sub>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/><br/>
+
+<a href="https://github.com/iY0MEE">
+  <img src="./assets/profile-card.svg" width="100%" alt="L0RD Y0MEE Profile Card" />
+</a>
+
+<br/>
+
+<a href="https://github.com/iY0MEE?tab=repositories">
+  <img src="./assets/language-stack.svg" width="100%" alt="Language Stack" />
+</a>
+
+<br/>
+
+<a href="https://github.com/iY0MEE?tab=repositories">
+  <img src="./assets/featured-projects.svg" width="100%" alt="Featured Repositories" />
+</a>
+
+<br/>
+
+<a href="https://github.com/iY0MEE">
+  <img src="./assets/activity-streak.svg" width="100%" alt="Daily Log and Contribution Streak" />
+</a>
+
+<br/>
+
+<sub>Auto-updated daily via GitHub Actions · Edit <a href="./config.json"><code>config.json</code></a> to customize starter planets &amp; slots</sub>
+
+</div>
